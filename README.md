@@ -2,6 +2,8 @@
 
 **Who's on the field this week?** FieldBook is a shared schedule for the school field. Coaches, club leaders, and band directors can see who has the field and when, so two groups don't show up for the same spot at the same time.
 
+👉 [access the live application](https://nicolejaneway.github.io/fieldbook-template/) 👈
+
 > This repo is a **template**. Click **Use this template → Create a new repository** to start your own copy, then fill in the sections marked ✏️.
 
 ## The problem
